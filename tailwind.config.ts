@@ -5,7 +5,7 @@ export default {
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
     "./lib/**/*.{ts,tsx}",
-    "./data/**/*.{json}",
+    "./data/**/*.json",
   ],
   theme: {
     extend: {

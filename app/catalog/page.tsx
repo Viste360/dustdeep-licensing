@@ -1,8 +1,13 @@
-import { searchTracks } from "@/lib/catalog";
-import CatalogClient from "./ui";
+type SearchParams = {
+  q?: string;
+};
 
-export default function CatalogPage({ searchParams }: { searchParams: { q?: string } }) {
-  const q = searchParams?.q ?? "";
-  const tracks = searchTracks(q);
-  return <CatalogClient initialQuery={q} initialTracks={tracks} />;
+export default async function CatalogPage({
+  searchParams,
+}: {
+  searchParams: Promise<SearchParams>;
+}) {
+  const { q = "" } = await searchParams;
+
+  // rest of your code
 }
